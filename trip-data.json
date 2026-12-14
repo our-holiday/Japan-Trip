@@ -11,11 +11,31 @@
     "Noah": 1150
   },
   "budget": [
-    { "category": "Flights", "estimated": 4800, "spent": 4650 },
-    { "category": "Accommodation", "estimated": 3600, "spent": 2100 },
-    { "category": "JR Pass & Transit", "estimated": 1500, "spent": 0 },
-    { "category": "Food & Dining", "estimated": 2200, "spent": 0 },
-    { "category": "Attractions & Tickets", "estimated": 1400, "spent": 380 }
+    {
+      "category": "Flights",
+      "estimated": 4800,
+      "spent": 4650
+    },
+    {
+      "category": "Accommodation",
+      "estimated": 3600,
+      "spent": 2100
+    },
+    {
+      "category": "JR Pass & Transit",
+      "estimated": 1500,
+      "spent": 0
+    },
+    {
+      "category": "Food & Dining",
+      "estimated": 2200,
+      "spent": 0
+    },
+    {
+      "category": "Attractions & Tickets",
+      "estimated": 1400,
+      "spent": 380
+    }
   ],
   "attractions": [
     {
@@ -48,28 +68,121 @@
   ],
   "itinerary": {
     "2026-10-10": [
-      { "id": "ev-1", "start": "09:00", "end": "11:00", "title": "Depart Auckland for Tokyo Narita", "type": "Transit", "notes": "Check in 3 hours early" },
-      { "id": "ev-2", "start": "18:00", "end": "20:00", "title": "Narita Express to Shinjuku Hotel", "type": "Transit", "notes": "Pick up Suica cards at terminal" }
+      {
+        "id": "ev-1",
+        "start": "09:00",
+        "end": "11:00",
+        "title": "Depart Auckland for Tokyo Narita",
+        "type": "Transit",
+        "notes": "Check in 3 hours early"
+      },
+      {
+        "id": "ev-2",
+        "start": "18:00",
+        "end": "20:00",
+        "title": "Narita Express to Shinjuku Hotel",
+        "type": "Transit",
+        "notes": "Pick up Suica cards at terminal"
+      }
     ],
     "2026-10-11": [
-      { "id": "ev-3", "start": "09:00", "end": "12:00", "title": "Senso-ji Temple & Nakamise Street", "type": "Sightseeing", "notes": "Try fresh melonpan" },
-      { "id": "ev-4", "start": "14:00", "end": "17:00", "title": "teamLab Planets TOKYO", "type": "Sightseeing", "notes": "Digital tickets in Vault tab" }
+      {
+        "id": "ev-3",
+        "start": "09:00",
+        "end": "12:00",
+        "title": "Senso-ji Temple & Nakamise Street",
+        "type": "Sightseeing",
+        "notes": "Try fresh melonpan"
+      },
+      {
+        "id": "ev-4",
+        "start": "14:00",
+        "end": "17:00",
+        "title": "teamLab Planets TOKYO",
+        "type": "Sightseeing",
+        "notes": "Digital tickets in Vault tab"
+      }
     ]
   },
   "packing": [
-    { "id": "pk-1", "category": "Documents & Money", "item": "Passports (6+ months validity)", "Jake": true, "Caitlin": true, "Noah": true },
-    { "id": "pk-2", "category": "Documents & Money", "item": "Travel Insurance Policy PDF", "Jake": true, "Caitlin": true, "Noah": false },
-    { "id": "pk-3", "category": "Tech & Power", "item": "Type A Japan Power Adapters", "Jake": true, "Caitlin": false, "Noah": false },
-    { "id": "pk-4", "category": "Tech & Power", "item": "20,000mAh Portable Power Bank", "Jake": true, "Caitlin": true, "Noah": false },
-    { "id": "pk-5", "category": "Clothing & Comfort", "item": "Comfortable Walking Sneakers", "Jake": false, "Caitlin": false, "Noah": false }
+    {
+      "id": "pk-1",
+      "category": "Documents & Money",
+      "item": "Passports (6+ months validity)",
+      "Jake": true,
+      "Caitlin": true,
+      "Noah": true
+    },
+    {
+      "id": "pk-2",
+      "category": "Documents & Money",
+      "item": "Travel Insurance Policy PDF",
+      "Jake": true,
+      "Caitlin": true,
+      "Noah": false
+    },
+    {
+      "id": "pk-3",
+      "category": "Tech & Power",
+      "item": "Type A Japan Power Adapters",
+      "Jake": true,
+      "Caitlin": false,
+      "Noah": false
+    },
+    {
+      "id": "pk-4",
+      "category": "Tech & Power",
+      "item": "20,000mAh Portable Power Bank",
+      "Jake": true,
+      "Caitlin": true,
+      "Noah": false
+    },
+    {
+      "id": "pk-5",
+      "category": "Clothing & Comfort",
+      "item": "Comfortable Walking Sneakers",
+      "Jake": false,
+      "Caitlin": false,
+      "Noah": false
+    }
   ],
   "checklist": [
-    { "id": "cl-1", "stage": "While Planning", "text": "Book return NZ -> Tokyo flights", "done": true },
-    { "id": "cl-2", "stage": "While Planning", "text": "Reserve Shinjuku & Kyoto family rooms", "done": true },
-    { "id": "cl-3", "stage": "1 Week Before", "text": "Complete Visit Japan Web immigration QR codes", "done": false },
-    { "id": "cl-4", "stage": "1 Week Before", "text": "Activate eSIMs & load Apple Wallet Suica", "done": false },
-    { "id": "cl-5", "stage": "Day Before", "text": "Online flight check-in & weigh suitcases", "done": false },
-    { "id": "cl-6", "stage": "Departure Day", "text": "Lock house, check passports & power banks in carry-on", "done": false }
+    {
+      "id": "cl-1",
+      "stage": "While Planning",
+      "text": "Book return NZ -> Tokyo flights",
+      "done": true
+    },
+    {
+      "id": "cl-2",
+      "stage": "While Planning",
+      "text": "Reserve Shinjuku & Kyoto family rooms",
+      "done": true
+    },
+    {
+      "id": "cl-3",
+      "stage": "1 Week Before",
+      "text": "Complete Visit Japan Web immigration QR codes",
+      "done": false
+    },
+    {
+      "id": "cl-4",
+      "stage": "1 Week Before",
+      "text": "Activate eSIMs & load Apple Wallet Suica",
+      "done": false
+    },
+    {
+      "id": "cl-5",
+      "stage": "Day Before",
+      "text": "Online flight check-in & weigh suitcases",
+      "done": false
+    },
+    {
+      "id": "cl-6",
+      "stage": "Departure Day",
+      "text": "Lock house, check passports & power banks in carry-on",
+      "done": false
+    }
   ],
   "documents": []
 }
