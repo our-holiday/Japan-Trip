@@ -1,0 +1,31 @@
+{
+  "name": "Japan Trip Planner — Jake, Caitlin & Noah",
+  "short_name": "Japan Trip",
+  "description": "Shared Japan itinerary, savings tracker, packing list & tickets for Jake, Caitlin, and Noah.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1a2035",
+  "theme_color": "#d6336c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
