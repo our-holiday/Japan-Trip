@@ -7,18 +7,18 @@
   },
   "savings": {
     "Jake": 7760,
-    "Caitlin": 4350,
-    "Noah": 1150
+    "Caitlin": 3000,
+    "Noah": 1000
   },
   "budget": [
     {
       "category": "Flights",
-      "estimated": 4800,
+      "estimated": 4389,
       "spent": 4650
     },
     {
       "category": "Accommodation",
-      "estimated": 3600,
+      "estimated": 3454,
       "spent": 2100
     },
     {
