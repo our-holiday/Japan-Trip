@@ -1,0 +1,75 @@
+{
+  "trip": {
+    "title": "Japan Family Adventure",
+    "startDate": "2026-10-10T09:00",
+    "endDate": "2026-10-24T21:00",
+    "nzdToJpy": 91.5
+  },
+  "savings": {
+    "Jake": 4200,
+    "Caitlin": 4350,
+    "Noah": 1150
+  },
+  "budget": [
+    { "category": "Flights", "estimated": 4800, "spent": 4650 },
+    { "category": "Accommodation", "estimated": 3600, "spent": 2100 },
+    { "category": "JR Pass & Transit", "estimated": 1500, "spent": 0 },
+    { "category": "Food & Dining", "estimated": 2200, "spent": 0 },
+    { "category": "Attractions & Tickets", "estimated": 1400, "spent": 380 }
+  ],
+  "attractions": [
+    {
+      "id": "att-1",
+      "name": "teamLab Planets TOKYO",
+      "location": "Toyosu, Tokyo",
+      "mapUrl": "https://maps.google.com/?q=teamLab+Planets+TOKYO",
+      "priceJpy": 4200,
+      "notes": "Book morning slot early; wear shorts or rollable pants for water rooms.",
+      "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "att-2",
+      "name": "Universal Studios Japan (USJ)",
+      "location": "Konohana Ward, Osaka",
+      "mapUrl": "https://maps.google.com/?q=Universal+Studios+Japan",
+      "priceJpy": 8900,
+      "notes": "Super Nintendo World timed entry via USJ app right at park opening.",
+      "image": "https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "att-3",
+      "name": "Fushimi Inari Taisha",
+      "location": "Fushimi Ward, Kyoto",
+      "mapUrl": "https://maps.google.com/?q=Fushimi+Inari+Taisha",
+      "priceJpy": 0,
+      "notes": "Free entry 24/7. Go before 7:30 AM to beat the crowds.",
+      "image": "https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "itinerary": {
+    "2026-10-10": [
+      { "id": "ev-1", "start": "09:00", "end": "11:00", "title": "Depart Auckland for Tokyo Narita", "type": "Transit", "notes": "Check in 3 hours early" },
+      { "id": "ev-2", "start": "18:00", "end": "20:00", "title": "Narita Express to Shinjuku Hotel", "type": "Transit", "notes": "Pick up Suica cards at terminal" }
+    ],
+    "2026-10-11": [
+      { "id": "ev-3", "start": "09:00", "end": "12:00", "title": "Senso-ji Temple & Nakamise Street", "type": "Sightseeing", "notes": "Try fresh melonpan" },
+      { "id": "ev-4", "start": "14:00", "end": "17:00", "title": "teamLab Planets TOKYO", "type": "Sightseeing", "notes": "Digital tickets in Vault tab" }
+    ]
+  },
+  "packing": [
+    { "id": "pk-1", "category": "Documents & Money", "item": "Passports (6+ months validity)", "Jake": true, "Caitlin": true, "Noah": true },
+    { "id": "pk-2", "category": "Documents & Money", "item": "Travel Insurance Policy PDF", "Jake": true, "Caitlin": true, "Noah": false },
+    { "id": "pk-3", "category": "Tech & Power", "item": "Type A Japan Power Adapters", "Jake": true, "Caitlin": false, "Noah": false },
+    { "id": "pk-4", "category": "Tech & Power", "item": "20,000mAh Portable Power Bank", "Jake": true, "Caitlin": true, "Noah": false },
+    { "id": "pk-5", "category": "Clothing & Comfort", "item": "Comfortable Walking Sneakers", "Jake": false, "Caitlin": false, "Noah": false }
+  ],
+  "checklist": [
+    { "id": "cl-1", "stage": "While Planning", "text": "Book return NZ -> Tokyo flights", "done": true },
+    { "id": "cl-2", "stage": "While Planning", "text": "Reserve Shinjuku & Kyoto family rooms", "done": true },
+    { "id": "cl-3", "stage": "1 Week Before", "text": "Complete Visit Japan Web immigration QR codes", "done": false },
+    { "id": "cl-4", "stage": "1 Week Before", "text": "Activate eSIMs & load Apple Wallet Suica", "done": false },
+    { "id": "cl-5", "stage": "Day Before", "text": "Online flight check-in & weigh suitcases", "done": false },
+    { "id": "cl-6", "stage": "Departure Day", "text": "Lock house, check passports & power banks in carry-on", "done": false }
+  ],
+  "documents": []
+}
