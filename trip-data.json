@@ -14,7 +14,7 @@
     {
       "category": "Flights",
       "estimated": 4389,
-      "spent": 4650
+      "spent": 4389
     },
     {
       "category": "Accommodation",
@@ -22,19 +22,19 @@
       "spent": 2100
     },
     {
-      "category": "JR Pass & Transit",
+      "category": "Food & Dining",
       "estimated": 1500,
       "spent": 0
     },
     {
-      "category": "Food & Dining",
-      "estimated": 2200,
+      "category": "Transport",
+      "estimated": 1500,
       "spent": 0
     },
     {
-      "category": "Attractions & Tickets",
-      "estimated": 1400,
-      "spent": 380
+      "category": "E-Sims",
+      "estimated": 500,
+      "spent": 0
     }
   ],
   "attractions": [
