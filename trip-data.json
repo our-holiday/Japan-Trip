@@ -33,6 +33,21 @@
     },
     {
       "category": "E-Sims",
+      "estimated": 360,
+      "spent": 0
+    },
+    {
+      "category": "Activities ",
+      "estimated": 1600,
+      "spent": 0
+    },
+    {
+      "category": "Spending Money",
+      "estimated": 5000,
+      "spent": 0
+    },
+    {
+      "category": "Miscellaneous ",
       "estimated": 500,
       "spent": 0
     }
